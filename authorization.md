@@ -1,10 +1,9 @@
 # 授权
 
-Mapresty安装完毕后, 会为操作系统的命令行终端生成一个全局命令: `mapresty`。
-
 * 获取SystemId
 ```bash
-$ mapresty sid /path/to/instance/config.json"
+$ cd /path/to/installation
+$ ./mapresty sid
 ```
 
 * 申请授权文件
@@ -17,5 +16,5 @@ $ mapresty sid /path/to/instance/config.json"
 
 * 启动Mapresty
 ```bash
-$ mapresty start /path/to/config.json
+$ ./mapresty start /path/to/config.json
 ```
