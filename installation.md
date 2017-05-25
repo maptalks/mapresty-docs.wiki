@@ -3,18 +3,10 @@
 MapResty的安装非常简单，只需要从[此处](https://github.com/MapTalks/mapresty/releases)下载压缩包，
 并解压到想安装的目录即可。
 
-有两种形式的压缩包：
-* 平台相关。压缩包中附带了平台相关的JRE和Node.js
-* 平台无关。需要额外安装[JRE(Java 7及以上)][1]和[Node.js(5.0及以上)][2]
-
-[1]: http://www.oracle.com/technetwork/java/javase/downloads/
-[2]: https://nodejs.org
-
-选择平台无关的压缩包时，在安装完JRE和Node.js后，可能需要为运行MapResty的用户设置系统路径，
-以确保可以在系统路径中优先找到安装的JRE和Node.js。
+压缩包中附带了平台相关的JRE和Node.js。
 
 假设安装的目录是`C:\mapresty`，那么可以将`C:\mapresty\bin`也加入系统路径。
-之后即可直接在CLI里运行`mapresty`来启动/停止MapResty。
+之后即可直接在CLI里运行`mapresty [command] <args>`来操作MapResty。
 
 
 # 运行
@@ -47,7 +39,30 @@ $ mapresty init /path/to/instance
     |- config.json
 {% endhighlight %}
 
-在进行一些[配置](configuration.html)之后，即可启动服务了。
+在进行一些[配置](configuration.html)之后，即可运行服务程序了。
+
+## 前台运行
+在当前终端中运行服务程序。可以`Ctrl-C`终止服务程序。
+```bash
+$ mapresty run /path/to/instance/config.json
+```
+
+# 服务
+可以把一个instance安装为系统服务。
+
+以下命令需要管理员权限。
+
+## 安装服务
+
+```bash
+$ mapresty install /path/to/instance/config.json
+```
+
+## 删除服务
+
+```bash
+$ mapresty uninstall /path/to/instance/config.json
+```
 
 ## 启动服务
 
