@@ -770,7 +770,7 @@
     </tr>
     <tr>
         <td>请求方法</td>
-        <td>POST</td>
+        <td>GET/POST</td>
     </tr>
     <tr>
         <td>路径参数</td>
