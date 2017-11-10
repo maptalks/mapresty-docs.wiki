@@ -8,6 +8,13 @@ MapResty的安装非常简单，只需要从[此处](https://github.com/MapTalks
 假设安装的目录是`C:\mapresty`，那么可以将`C:\mapresty\bin`也加入系统路径。
 之后即可直接在CLI里运行`mapresty [command] <args>`来操作MapResty。
 
+# 获取SID
+## linux
+```shell
+$ cd /opt
+$ unzip /path/to/mapresty-v0.4.0.zip
+$ opt/mapresty/bin/mapresty sid
+```
 
 # 运行
 
