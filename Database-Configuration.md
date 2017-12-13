@@ -218,7 +218,7 @@ SQLite/Spatialite的配置方法:
     //数据库名称
     "database": "testdb",
     //jdbc连接参数
-    "parameters": "8",
+    "parameters": "",
     //用户名
     "username": "postgresql",
     //访问密码
@@ -229,6 +229,17 @@ SQLite/Spatialite的配置方法:
         "initialSize": 3
     }
 }
+```
+**注意**
+PostgreSQL默认情况需修改客户端访问策略，需如下修改pg_hba.conf中的设置
+```
+ vi /var/lib/pgsql/10/data/pg_hba.conf
+     # 修改如下内容
+     # "local" is for Unix domain socket connections only
+     local   all   all   trust
+     # IPv4 local connections:
+     host    all  all  127.0.0.1/32    trust
+     host    all  all  0.0.0.0/0      md5
 ```
 ## MongoDB
 ```javascript
