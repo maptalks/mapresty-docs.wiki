@@ -53,8 +53,11 @@ $ mapresty init /path/to/instance
 ```bash
 $ mapresty run /path/to/instance/config.json
 ```
+前提运行没问题后, 可以用[supervisord](http://supervisord.org/)等来管理mapresty进程.
 
 # 服务
+(不推荐)
+
 可以把一个instance安装为系统服务。
 
 以下命令需要管理员权限。
