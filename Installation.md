@@ -1,6 +1,6 @@
 # 安装
 
-MapResty的安装非常简单，只需要从[此处](https://github.com/MapTalks/mapresty/releases)下载压缩包，
+mapresty的安装非常简单，只需要从[此处](https://github.com/MapTalks/mapresty/releases)下载压缩包，
 并解压到想安装的目录即可。
 
 压缩包中附带了平台相关的JRE和Node.js。
@@ -13,7 +13,7 @@ MapResty的安装非常简单，只需要从[此处](https://github.com/MapTalks
 ```shell
 $ cd /opt
 $ unzip /path/to/mapresty-v0.4.0.zip
-$ opt/mapresty/bin/mapresty sid
+$ /opt/mapresty/bin/mapresty sid
 ```
 
 # 运行
